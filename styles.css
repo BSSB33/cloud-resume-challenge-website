@@ -494,6 +494,31 @@ html {
     font-size: 0.85rem;
 }
 
+/* Compact variant for lighter-weight badges (partner credentials, skill badges) */
+.certifications-list--compact {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1.25rem;
+}
+
+.certifications-list--compact .cert-item {
+    padding: 1.25rem 1rem 1rem;
+    border-top-width: 3px;
+}
+
+.certifications-list--compact .cert-icon {
+    width: 90px;
+    height: 90px;
+    margin-bottom: 0.75rem;
+}
+
+.certifications-list--compact .cert-link h4 {
+    font-size: 0.85rem;
+}
+
+.certifications-list--compact .cert-item p {
+    font-size: 0.8rem;
+}
+
 /* Projects Section */
 .projects-grid {
     display: grid;
